@@ -20,7 +20,7 @@ This one is important since its on Albertos resume Dockers and containers. Its k
 [[Network Configuration]]
 Also important 
 
-[[Linux security]]  139.182.180.204
+[[Linux security]]
 
 [[Firewall setup]]
 
